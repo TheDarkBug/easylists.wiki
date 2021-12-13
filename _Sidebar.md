@@ -1,5 +1,5 @@
 # Overview
 
-[Installation](#Installation)
+[Installation](https://github.com/TheDarkBug/easylists/wiki/Installation)
 
-[Getting Started](#Getting-Started)
+[Getting Started](https://github.com/TheDarkBug/easylists/wiki/Getting-Started)
