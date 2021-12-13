@@ -1,6 +1,4 @@
-# Getting started
-The first thing you need to do is download the library.
-
+# Installing the library
 Installing the library is quite easy, you can do it using [git](https://github.com/TheDarkBug/easylists/wiki/Getting_Started#git) (yes, the scary command line thing) or by downloading the source code in a [zip file](https://github.com/TheDarkBug/easylists/wiki/Getting_Started#zip-file).
 
 ## Git
