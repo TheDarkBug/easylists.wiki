@@ -11,4 +11,4 @@ To compile you should add `-lelists` to your compile command, so it becomes some
 ```shell
 g++ -o main main.cpp -lelists
 ```
-And that's it. You can now read the [documentation]() and start using the library.
+And that's it. You can now read the [reference](https://github.com/TheDarkBug/easylists/wiki/Reference) and start using the library.
